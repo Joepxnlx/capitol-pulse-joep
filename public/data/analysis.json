@@ -1,7 +1,7 @@
 {
   "mode": "educational-analysis",
   "metadata": {
-    "updatedAt": "2026-12-02T03:59:47Z",
+    "updatedAt": "2026-12-03T03:39:14Z",
     "modelVersion": "five-pillars-v2-notifications",
     "liveUpdatedAt": "2026-11-27T20:09:12Z",
     "refreshIntervalHours": 4,
@@ -92,13 +92,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 205.54,
-        "priceDate": "2026-12-01",
-        "sma50": 221.42,
-        "sma200": 192.39,
-        "rsi14": 26.5,
-        "atr14": 5.84,
-        "annualizedVolatilityPct": 31.0,
+        "price": 205.44,
+        "priceDate": "2026-12-02",
+        "sma50": 221.32,
+        "sma200": 192.41,
+        "rsi14": 26.0,
+        "atr14": 5.89,
+        "annualizedVolatilityPct": 30.8,
         "fiftyTwoWeekHigh": 255.9,
         "fiftyTwoWeekLow": 144.97
       },
@@ -107,7 +107,7 @@
         "netIncomeGrowthYoYPct": 12.2,
         "netMarginPct": 20.4,
         "freeCashFlowMarginPct": 23.3,
-        "peRatio": null,
+        "peRatio": 29.2,
         "debtToEquity": 0.23
       },
       "factors": [
@@ -135,20 +135,20 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.2."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 29.2; schuld/eigen vermogen 0.2."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +6.8%; RSI 26.5; volatiliteit 31.0%."
+          "detail": "Koers t.o.v. 200-daags +6.8%; RSI 26.0; volatiliteit 30.8%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -182,13 +182,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 273.72,
-        "priceDate": "2026-12-01",
-        "sma50": 311.6,
-        "sma200": 342.77,
-        "rsi14": 18.7,
-        "atr14": 13.7,
-        "annualizedVolatilityPct": 49.0,
+        "price": 276.53,
+        "priceDate": "2026-12-02",
+        "sma50": 311.29,
+        "sma200": 342.25,
+        "rsi14": 19.2,
+        "atr14": 13.67,
+        "annualizedVolatilityPct": 48.4,
         "fiftyTwoWeekHigh": 681.2,
         "fiftyTwoWeekLow": 252.84
       },
@@ -197,7 +197,7 @@
         "netIncomeGrowthYoYPct": 55.8,
         "netMarginPct": 22.0,
         "freeCashFlowMarginPct": 41.1,
-        "peRatio": null,
+        "peRatio": 15.8,
         "debtToEquity": 0.42
       },
       "factors": [
@@ -225,20 +225,20 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.4."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 15.8; schuld/eigen vermogen 0.4."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -20.1%; RSI 18.7; volatiliteit 49.0%."
+          "detail": "Koers t.o.v. 200-daags -19.2%; RSI 19.2; volatiliteit 48.4%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -272,13 +272,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 227.66,
-        "priceDate": "2026-12-01",
-        "sma50": 227.05,
-        "sma200": 189.91,
-        "rsi14": 30.3,
-        "atr14": 9.18,
-        "annualizedVolatilityPct": 57.7,
+        "price": 235.43,
+        "priceDate": "2026-12-02",
+        "sma50": 228.09,
+        "sma200": 189.99,
+        "rsi14": 38.8,
+        "atr14": 9.25,
+        "annualizedVolatilityPct": 57.3,
         "fiftyTwoWeekHigh": 291.09,
         "fiftyTwoWeekLow": 118.15
       },
@@ -287,7 +287,7 @@
         "netIncomeGrowthYoYPct": 40.8,
         "netMarginPct": 11.3,
         "freeCashFlowMarginPct": 15.7,
-        "peRatio": null,
+        "peRatio": 17.4,
         "debtToEquity": 0.42
       },
       "factors": [
@@ -315,22 +315,22 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.4."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 17.4; schuld/eigen vermogen 0.4."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +19.9%; RSI 30.3; volatiliteit 57.7%."
+          "detail": "Koers t.o.v. 200-daags +23.9%; RSI 38.8; volatiliteit 57.3%."
         }
       ],
-      "score": 3,
-      "complete": false,
-      "signal": "AVOID",
-      "signalLabel": "Geen koop",
+      "score": 4,
+      "complete": true,
+      "signal": "WAIT",
+      "signalLabel": "Wachten op bevestiging",
       "strategy": {
         "active": false,
         "entryLow": null,
@@ -362,13 +362,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 105.37,
-        "priceDate": "2026-12-01",
-        "sma50": 97.98,
-        "sma200": 93.35,
-        "rsi14": 46.1,
+        "price": 105.72,
+        "priceDate": "2026-12-02",
+        "sma50": 98.21,
+        "sma200": 93.39,
+        "rsi14": 46.5,
         "atr14": 3.34,
-        "annualizedVolatilityPct": 42.1,
+        "annualizedVolatilityPct": 41.3,
         "fiftyTwoWeekHigh": 112.55,
         "fiftyTwoWeekLow": 79.12
       },
@@ -377,7 +377,7 @@
         "netIncomeGrowthYoYPct": -17.0,
         "netMarginPct": 9.0,
         "freeCashFlowMarginPct": 17.6,
-        "peRatio": null,
+        "peRatio": 24.0,
         "debtToEquity": 0.59
       },
       "factors": [
@@ -405,20 +405,20 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 24.0; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "good",
           "passed": true,
-          "detail": "Koers t.o.v. 200-daags +12.9%; RSI 46.1; volatiliteit 42.1%."
+          "detail": "Koers t.o.v. 200-daags +13.2%; RSI 46.5; volatiliteit 41.3%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -452,13 +452,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 475.46,
-        "priceDate": "2026-12-01",
-        "sma50": 518.8,
-        "sma200": 446.13,
-        "rsi14": 20.1,
-        "atr14": 16.1,
-        "annualizedVolatilityPct": 28.2,
+        "price": 476.54,
+        "priceDate": "2026-12-02",
+        "sma50": 518.37,
+        "sma200": 446.52,
+        "rsi14": 23.9,
+        "atr14": 15.66,
+        "annualizedVolatilityPct": 28.1,
         "fiftyTwoWeekHigh": 559.15,
         "fiftyTwoWeekLow": 349.2
       },
@@ -467,7 +467,7 @@
         "netIncomeGrowthYoYPct": 32.0,
         "netMarginPct": 41.2,
         "freeCashFlowMarginPct": 17.3,
-        "peRatio": null,
+        "peRatio": 24.9,
         "debtToEquity": 0.12
       },
       "factors": [
@@ -495,20 +495,20 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.1."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 24.9; schuld/eigen vermogen 0.1."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +6.6%; RSI 20.1; volatiliteit 28.2%."
+          "detail": "Koers t.o.v. 200-daags +6.7%; RSI 23.9; volatiliteit 28.1%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -542,13 +542,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 299.98,
-        "priceDate": "2026-12-01",
-        "sma50": 314.61,
-        "sma200": 336.04,
-        "rsi14": 56.2,
-        "atr14": 12.48,
-        "annualizedVolatilityPct": 41.8,
+        "price": 291.63,
+        "priceDate": "2026-12-02",
+        "sma50": 313.42,
+        "sma200": 335.99,
+        "rsi14": 49.1,
+        "atr14": 12.54,
+        "annualizedVolatilityPct": 42.2,
         "fiftyTwoWeekHigh": 408.61,
         "fiftyTwoWeekLow": 262.73
       },
@@ -557,7 +557,7 @@
         "netIncomeGrowthYoYPct": -24.3,
         "netMarginPct": 50.0,
         "freeCashFlowMarginPct": 4.2,
-        "peRatio": null,
+        "peRatio": 15.2,
         "debtToEquity": 0.21
       },
       "factors": [
@@ -585,20 +585,20 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.2."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 15.2; schuld/eigen vermogen 0.2."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -10.7%; RSI 56.2; volatiliteit 41.8%."
+          "detail": "Koers t.o.v. 200-daags -13.2%; RSI 49.1; volatiliteit 42.2%."
         }
       ],
-      "score": 1,
-      "complete": false,
+      "score": 2,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Geen koop",
       "strategy": {
@@ -632,13 +632,13 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
       },
       "market": {
-        "price": 38.31,
-        "priceDate": "2026-12-01",
-        "sma50": 41.96,
-        "sma200": 55.41,
-        "rsi14": 44.0,
-        "atr14": 1.41,
-        "annualizedVolatilityPct": 38.2,
+        "price": 37.21,
+        "priceDate": "2026-12-02",
+        "sma50": 41.81,
+        "sma200": 55.18,
+        "rsi14": 40.4,
+        "atr14": 1.46,
+        "annualizedVolatilityPct": 37.5,
         "fiftyTwoWeekHigh": 88.93,
         "fiftyTwoWeekLow": 35.14
       },
@@ -647,7 +647,7 @@
         "netIncomeGrowthYoYPct": 154.6,
         "netMarginPct": 4.6,
         "freeCashFlowMarginPct": 3.1,
-        "peRatio": null,
+        "peRatio": 10.3,
         "debtToEquity": 0.65
       },
       "factors": [
@@ -675,20 +675,20 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 10.3; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -30.9%; RSI 44.0; volatiliteit 38.2%."
+          "detail": "Koers t.o.v. 200-daags -32.6%; RSI 40.4; volatiliteit 37.5%."
         }
       ],
-      "score": 0,
-      "complete": false,
+      "score": 1,
+      "complete": true,
       "signal": "REDUCE",
       "signalLabel": "Risicosignaal",
       "strategy": {
@@ -722,13 +722,13 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
       },
       "market": {
-        "price": 58.78,
-        "priceDate": "2026-12-01",
-        "sma50": 56.89,
-        "sma200": 61.3,
-        "rsi14": 44.6,
+        "price": 59.34,
+        "priceDate": "2026-12-02",
+        "sma50": 56.95,
+        "sma200": 61.27,
+        "rsi14": 48.5,
         "atr14": 0.94,
-        "annualizedVolatilityPct": 18.0,
+        "annualizedVolatilityPct": 18.1,
         "fiftyTwoWeekHigh": 67.94,
         "fiftyTwoWeekLow": 53.15
       },
@@ -737,7 +737,7 @@
         "netIncomeGrowthYoYPct": 27.9,
         "netMarginPct": 22.3,
         "freeCashFlowMarginPct": null,
-        "peRatio": null,
+        "peRatio": 40.9,
         "debtToEquity": 0.81
       },
       "factors": [
@@ -765,16 +765,16 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
+          "status": "bad",
           "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.8."
+          "detail": "K/W 40.9; schuld/eigen vermogen 0.8."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -4.1%; RSI 44.6; volatiliteit 18.0%."
+          "detail": "Koers t.o.v. 200-daags -3.1%; RSI 48.5; volatiliteit 18.1%."
         }
       ],
       "score": 2,
@@ -812,12 +812,12 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
       },
       "market": {
-        "price": 101.68,
-        "priceDate": "2026-12-01",
-        "sma50": 104.71,
-        "sma200": 103.12,
-        "rsi14": 54.7,
-        "atr14": 4.04,
+        "price": 101.44,
+        "priceDate": "2026-12-02",
+        "sma50": 104.61,
+        "sma200": 103.24,
+        "rsi14": 51.0,
+        "atr14": 3.83,
         "annualizedVolatilityPct": 42.6,
         "fiftyTwoWeekHigh": 130.37,
         "fiftyTwoWeekLow": 72.8
@@ -827,7 +827,7 @@
         "netIncomeGrowthYoYPct": 59.2,
         "netMarginPct": 22.3,
         "freeCashFlowMarginPct": 20.5,
-        "peRatio": null,
+        "peRatio": 27.0,
         "debtToEquity": 0.58
       },
       "factors": [
@@ -855,22 +855,22 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 27.0; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -1.4%; RSI 54.7; volatiliteit 42.6%."
+          "detail": "Koers t.o.v. 200-daags -1.7%; RSI 51.0; volatiliteit 42.6%."
         }
       ],
-      "score": 3,
-      "complete": false,
-      "signal": "AVOID",
-      "signalLabel": "Geen koop",
+      "score": 4,
+      "complete": true,
+      "signal": "WAIT",
+      "signalLabel": "Wachten op bevestiging",
       "strategy": {
         "active": false,
         "entryLow": null,
