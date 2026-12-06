@@ -1,7 +1,7 @@
 {
   "mode": "educational-analysis",
   "metadata": {
-    "updatedAt": "2026-12-06T02:04:10Z",
+    "updatedAt": "2026-12-06T10:42:19Z",
     "modelVersion": "five-pillars-v2-notifications",
     "liveUpdatedAt": "2026-12-05T20:48:14Z",
     "refreshIntervalHours": 4,
@@ -107,7 +107,7 @@
         "netIncomeGrowthYoYPct": 12.2,
         "netMarginPct": 20.4,
         "freeCashFlowMarginPct": 23.3,
-        "peRatio": null,
+        "peRatio": 29.0,
         "debtToEquity": 0.23
       },
       "factors": [
@@ -135,9 +135,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.2."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 29.0; schuld/eigen vermogen 0.2."
         },
         {
           "key": "trend",
@@ -147,8 +147,8 @@
           "detail": "Koers t.o.v. 200-daags +6.3%; RSI 26.4; volatiliteit 30.8%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -197,7 +197,7 @@
         "netIncomeGrowthYoYPct": 55.8,
         "netMarginPct": 22.0,
         "freeCashFlowMarginPct": 41.1,
-        "peRatio": null,
+        "peRatio": 15.8,
         "debtToEquity": 0.42
       },
       "factors": [
@@ -225,9 +225,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.4."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 15.8; schuld/eigen vermogen 0.4."
         },
         {
           "key": "trend",
@@ -237,8 +237,8 @@
           "detail": "Koers t.o.v. 200-daags -18.9%; RSI 20.8; volatiliteit 48.6%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -287,7 +287,7 @@
         "netIncomeGrowthYoYPct": 40.8,
         "netMarginPct": 11.3,
         "freeCashFlowMarginPct": 15.7,
-        "peRatio": null,
+        "peRatio": 18.9,
         "debtToEquity": 0.42
       },
       "factors": [
@@ -315,9 +315,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.4."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 18.9; schuld/eigen vermogen 0.4."
         },
         {
           "key": "trend",
@@ -327,10 +327,10 @@
           "detail": "Koers t.o.v. 200-daags +34.8%; RSI 53.1; volatiliteit 58.3%."
         }
       ],
-      "score": 3,
-      "complete": false,
-      "signal": "AVOID",
-      "signalLabel": "Geen koop",
+      "score": 4,
+      "complete": true,
+      "signal": "WAIT",
+      "signalLabel": "Wachten op bevestiging",
       "strategy": {
         "active": false,
         "entryLow": null,
@@ -377,7 +377,7 @@
         "netIncomeGrowthYoYPct": -17.0,
         "netMarginPct": 9.0,
         "freeCashFlowMarginPct": 17.6,
-        "peRatio": null,
+        "peRatio": 24.8,
         "debtToEquity": 0.59
       },
       "factors": [
@@ -405,9 +405,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 24.8; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
@@ -417,8 +417,8 @@
           "detail": "Koers t.o.v. 200-daags +16.8%; RSI 62.4; volatiliteit 41.3%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -467,7 +467,7 @@
         "netIncomeGrowthYoYPct": 32.0,
         "netMarginPct": 41.2,
         "freeCashFlowMarginPct": 17.3,
-        "peRatio": null,
+        "peRatio": 23.5,
         "debtToEquity": 0.12
       },
       "factors": [
@@ -495,9 +495,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.1."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 23.5; schuld/eigen vermogen 0.1."
         },
         {
           "key": "trend",
@@ -507,8 +507,8 @@
           "detail": "Koers t.o.v. 200-daags +0.6%; RSI 16.2; volatiliteit 29.3%."
         }
       ],
-      "score": 3,
-      "complete": false,
+      "score": 4,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Vermijden",
       "strategy": {
@@ -557,7 +557,7 @@
         "netIncomeGrowthYoYPct": -24.3,
         "netMarginPct": 50.0,
         "freeCashFlowMarginPct": 4.2,
-        "peRatio": null,
+        "peRatio": 14.9,
         "debtToEquity": 0.21
       },
       "factors": [
@@ -585,9 +585,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.2."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 14.9; schuld/eigen vermogen 0.2."
         },
         {
           "key": "trend",
@@ -597,8 +597,8 @@
           "detail": "Koers t.o.v. 200-daags -15.0%; RSI 44.9; volatiliteit 42.1%."
         }
       ],
-      "score": 1,
-      "complete": false,
+      "score": 2,
+      "complete": true,
       "signal": "AVOID",
       "signalLabel": "Geen koop",
       "strategy": {
@@ -647,7 +647,7 @@
         "netIncomeGrowthYoYPct": 154.6,
         "netMarginPct": 4.6,
         "freeCashFlowMarginPct": 3.1,
-        "peRatio": null,
+        "peRatio": 10.5,
         "debtToEquity": 0.65
       },
       "factors": [
@@ -675,9 +675,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 10.5; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
@@ -687,8 +687,8 @@
           "detail": "Koers t.o.v. 200-daags -30.6%; RSI 46.7; volatiliteit 37.1%."
         }
       ],
-      "score": 0,
-      "complete": false,
+      "score": 1,
+      "complete": true,
       "signal": "REDUCE",
       "signalLabel": "Risicosignaal",
       "strategy": {
@@ -737,7 +737,7 @@
         "netIncomeGrowthYoYPct": 27.9,
         "netMarginPct": 22.3,
         "freeCashFlowMarginPct": null,
-        "peRatio": null,
+        "peRatio": 41.6,
         "debtToEquity": 0.81
       },
       "factors": [
@@ -765,9 +765,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
+          "status": "bad",
           "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.8."
+          "detail": "K/W 41.6; schuld/eigen vermogen 0.8."
         },
         {
           "key": "trend",
@@ -827,7 +827,7 @@
         "netIncomeGrowthYoYPct": 59.2,
         "netMarginPct": 22.3,
         "freeCashFlowMarginPct": 20.5,
-        "peRatio": null,
+        "peRatio": 29.1,
         "debtToEquity": 0.58
       },
       "factors": [
@@ -855,9 +855,9 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "unavailable",
-          "passed": false,
-          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
+          "status": "good",
+          "passed": true,
+          "detail": "K/W 29.1; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
@@ -867,21 +867,21 @@
           "detail": "Koers t.o.v. 200-daags +5.7%; RSI 69.6; volatiliteit 45.2%."
         }
       ],
-      "score": 4,
-      "complete": false,
-      "signal": "EXIT",
-      "signalLabel": "5/5-bevestiging vervallen",
+      "score": 5,
+      "complete": true,
+      "signal": "BUY",
+      "signalLabel": "Koopkandidaat",
       "strategy": {
-        "active": false,
+        "active": true,
         "entryLow": 107.47,
         "entryHigh": 109.46,
         "stopLoss": 100.7,
         "takeProfit": 126.97,
         "rewardRiskRatio": 2,
-        "startedAt": "2026-12-05T20:48:15Z",
-        "exitReason": "model",
-        "exitAt": "2026-12-06T02:04:10Z",
-        "exitPrice": 109.46,
+        "startedAt": "2026-12-06T10:42:19Z",
+        "exitReason": null,
+        "exitAt": null,
+        "exitPrice": null,
         "rule": "Alleen actief bij recente aankoop en 5/5 geslaagde pijlers."
       },
       "marketSourceUrl": "https://finance.yahoo.com/quote/CSCO"
