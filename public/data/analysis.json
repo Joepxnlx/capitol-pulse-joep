@@ -1,9 +1,9 @@
 {
   "mode": "educational-analysis",
   "metadata": {
-    "updatedAt": "2026-12-07T10:16:44Z",
+    "updatedAt": "2026-12-07T23:57:06Z",
     "modelVersion": "five-pillars-v2-notifications",
-    "liveUpdatedAt": "2026-12-05T20:48:14Z",
+    "liveUpdatedAt": "2026-12-07T23:57:06Z",
     "refreshIntervalHours": 4,
     "priceSource": "Yahoo Finance chart endpoint",
     "fundamentalsSource": "Yahoo Finance fundamentals time-series",
@@ -92,65 +92,65 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 204.46,
-        "priceDate": "2026-12-04",
-        "sma50": 221.06,
-        "sma200": 192.41,
-        "rsi14": 26.4,
-        "atr14": 6.1,
+        "price": 205.39,
+        "priceDate": "2026-12-07",
+        "sma50": 220.95,
+        "sma200": 192.43,
+        "rsi14": 27.9,
+        "atr14": 6.23,
         "annualizedVolatilityPct": 30.8,
         "fiftyTwoWeekHigh": 255.9,
         "fiftyTwoWeekLow": 144.97
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 13.2,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": 12.2,
-        "netMarginPct": 20.4,
-        "freeCashFlowMarginPct": 23.3,
-        "peRatio": 29.0,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.23
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "good",
-          "passed": true,
-          "detail": "Omzet j-o-j +13.2%; nettowinst j-o-j +12.2%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j +12.2%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 20.4%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "good",
-          "passed": true,
-          "detail": "Vrije-kasstroommarge: 23.3%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 29.0; schuld/eigen vermogen 0.2."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.2."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +6.3%; RSI 26.4; volatiliteit 30.8%."
+          "detail": "Koers t.o.v. 200-daags +6.7%; RSI 27.9; volatiliteit 30.8%."
         }
       ],
-      "score": 4,
-      "complete": true,
-      "signal": "AVOID",
-      "signalLabel": "Vermijden",
+      "score": 0,
+      "complete": false,
+      "signal": "REDUCE",
+      "signalLabel": "Risicosignaal",
       "strategy": {
         "active": false,
         "entryLow": null,
@@ -182,65 +182,65 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 276.65,
-        "priceDate": "2026-12-04",
-        "sma50": 310.99,
-        "sma200": 341.14,
-        "rsi14": 20.8,
-        "atr14": 14.94,
-        "annualizedVolatilityPct": 48.6,
+        "price": 273.77,
+        "priceDate": "2026-12-07",
+        "sma50": 310.95,
+        "sma200": 340.61,
+        "rsi14": 17.5,
+        "atr14": 15.39,
+        "annualizedVolatilityPct": 48.2,
         "fiftyTwoWeekHigh": 681.2,
         "fiftyTwoWeekLow": 252.84
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 12.1,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": 55.8,
-        "netMarginPct": 22.0,
-        "freeCashFlowMarginPct": 41.1,
-        "peRatio": 15.8,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.42
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "good",
-          "passed": true,
-          "detail": "Omzet j-o-j +12.1%; nettowinst j-o-j +55.8%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j +55.8%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 22.0%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "good",
-          "passed": true,
-          "detail": "Vrije-kasstroommarge: 41.1%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 15.8; schuld/eigen vermogen 0.4."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.4."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -18.9%; RSI 20.8; volatiliteit 48.6%."
+          "detail": "Koers t.o.v. 200-daags -19.6%; RSI 17.5; volatiliteit 48.2%."
         }
       ],
-      "score": 4,
-      "complete": true,
-      "signal": "AVOID",
-      "signalLabel": "Vermijden",
+      "score": 0,
+      "complete": false,
+      "signal": "REDUCE",
+      "signalLabel": "Risicosignaal",
       "strategy": {
         "active": false,
         "entryLow": null,
@@ -272,65 +272,65 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 256.63,
-        "priceDate": "2026-12-04",
-        "sma50": 231.0,
-        "sma200": 190.33,
-        "rsi14": 53.1,
-        "atr14": 10.81,
-        "annualizedVolatilityPct": 58.3,
+        "price": 247.95,
+        "priceDate": "2026-12-07",
+        "sma50": 232.43,
+        "sma200": 190.49,
+        "rsi14": 50.1,
+        "atr14": 11.43,
+        "annualizedVolatilityPct": 58.6,
         "fiftyTwoWeekHigh": 291.09,
         "fiftyTwoWeekLow": 118.15
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 6.2,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": 40.8,
-        "netMarginPct": 11.3,
-        "freeCashFlowMarginPct": 15.7,
-        "peRatio": 18.9,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.42
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "good",
-          "passed": true,
-          "detail": "Omzet j-o-j +6.2%; nettowinst j-o-j +40.8%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j +40.8%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 11.3%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "good",
-          "passed": true,
-          "detail": "Vrije-kasstroommarge: 15.7%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 18.9; schuld/eigen vermogen 0.4."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.4."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +34.8%; RSI 53.1; volatiliteit 58.3%."
+          "detail": "Koers t.o.v. 200-daags +30.2%; RSI 50.1; volatiliteit 58.6%."
         }
       ],
-      "score": 4,
-      "complete": true,
-      "signal": "WAIT",
-      "signalLabel": "Wachten op bevestiging",
+      "score": 0,
+      "complete": false,
+      "signal": "AVOID",
+      "signalLabel": "Geen koop",
       "strategy": {
         "active": false,
         "entryLow": null,
@@ -362,65 +362,65 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 109.18,
-        "priceDate": "2026-12-04",
-        "sma50": 98.9,
-        "sma200": 93.48,
-        "rsi14": 62.4,
-        "atr14": 3.26,
+        "price": 109.16,
+        "priceDate": "2026-12-07",
+        "sma50": 99.27,
+        "sma200": 93.53,
+        "rsi14": 67.3,
+        "atr14": 3.1,
         "annualizedVolatilityPct": 41.3,
         "fiftyTwoWeekHigh": 112.55,
         "fiftyTwoWeekLow": 79.12
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 3.1,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": -17.0,
-        "netMarginPct": 9.0,
-        "freeCashFlowMarginPct": 17.6,
-        "peRatio": 24.8,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.59
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "bad",
+          "status": "unavailable",
           "passed": false,
-          "detail": "Omzet j-o-j +3.1%; nettowinst j-o-j -17.0%."
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j -17.0%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 9.0%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "good",
-          "passed": true,
-          "detail": "Vrije-kasstroommarge: 17.6%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 24.8; schuld/eigen vermogen 0.6."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "good",
           "passed": true,
-          "detail": "Koers t.o.v. 200-daags +16.8%; RSI 62.4; volatiliteit 41.3%."
+          "detail": "Koers t.o.v. 200-daags +16.7%; RSI 67.3; volatiliteit 41.3%."
         }
       ],
-      "score": 4,
-      "complete": true,
-      "signal": "AVOID",
-      "signalLabel": "Vermijden",
+      "score": 1,
+      "complete": false,
+      "signal": "REDUCE",
+      "signalLabel": "Risicosignaal",
       "strategy": {
         "active": false,
         "entryLow": null,
@@ -452,65 +452,65 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 450.0,
-        "priceDate": "2026-12-04",
-        "sma50": 516.74,
-        "sma200": 447.12,
-        "rsi14": 16.2,
-        "atr14": 16.36,
-        "annualizedVolatilityPct": 29.3,
+        "price": 458.57,
+        "priceDate": "2026-12-07",
+        "sma50": 515.59,
+        "sma200": 447.43,
+        "rsi14": 23.4,
+        "atr14": 16.29,
+        "annualizedVolatilityPct": 29.6,
         "fiftyTwoWeekHigh": 559.15,
         "fiftyTwoWeekLow": 349.2
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 18.8,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": 32.0,
-        "netMarginPct": 41.2,
-        "freeCashFlowMarginPct": 17.3,
-        "peRatio": 23.5,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.12
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "good",
-          "passed": true,
-          "detail": "Omzet j-o-j +18.8%; nettowinst j-o-j +32.0%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j +32.0%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 41.2%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "good",
-          "passed": true,
-          "detail": "Vrije-kasstroommarge: 17.3%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 23.5; schuld/eigen vermogen 0.1."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.1."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +0.6%; RSI 16.2; volatiliteit 29.3%."
+          "detail": "Koers t.o.v. 200-daags +2.5%; RSI 23.4; volatiliteit 29.6%."
         }
       ],
-      "score": 4,
-      "complete": true,
-      "signal": "AVOID",
-      "signalLabel": "Vermijden",
+      "score": 0,
+      "complete": false,
+      "signal": "REDUCE",
+      "signalLabel": "Risicosignaal",
       "strategy": {
         "active": false,
         "entryLow": null,
@@ -542,63 +542,63 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 285.39,
-        "priceDate": "2026-12-04",
-        "sma50": 311.35,
-        "sma200": 335.84,
-        "rsi14": 44.9,
-        "atr14": 12.09,
-        "annualizedVolatilityPct": 42.1,
+        "price": 287.75,
+        "priceDate": "2026-12-07",
+        "sma50": 310.23,
+        "sma200": 335.7,
+        "rsi14": 52.2,
+        "atr14": 11.63,
+        "annualizedVolatilityPct": 42.0,
         "fiftyTwoWeekHigh": 408.61,
         "fiftyTwoWeekLow": 262.73
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 24.7,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": -24.3,
-        "netMarginPct": 50.0,
-        "freeCashFlowMarginPct": 4.2,
-        "peRatio": 14.9,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.21
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "bad",
+          "status": "unavailable",
           "passed": false,
-          "detail": "Omzet j-o-j +24.7%; nettowinst j-o-j -24.3%."
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j -24.3%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 50.0%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "bad",
+          "status": "unavailable",
           "passed": false,
-          "detail": "Vrije-kasstroommarge: 4.2%."
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 14.9; schuld/eigen vermogen 0.2."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.2."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -15.0%; RSI 44.9; volatiliteit 42.1%."
+          "detail": "Koers t.o.v. 200-daags -14.3%; RSI 52.2; volatiliteit 42.0%."
         }
       ],
-      "score": 2,
-      "complete": true,
+      "score": 0,
+      "complete": false,
       "signal": "AVOID",
       "signalLabel": "Geen koop",
       "strategy": {
@@ -632,63 +632,63 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
       },
       "market": {
-        "price": 37.98,
-        "priceDate": "2026-12-04",
-        "sma50": 41.55,
-        "sma200": 54.74,
-        "rsi14": 46.7,
-        "atr14": 1.52,
-        "annualizedVolatilityPct": 37.1,
+        "price": 36.78,
+        "priceDate": "2026-12-07",
+        "sma50": 41.39,
+        "sma200": 54.53,
+        "rsi14": 45.7,
+        "atr14": 1.53,
+        "annualizedVolatilityPct": 37.5,
         "fiftyTwoWeekHigh": 88.93,
         "fiftyTwoWeekLow": 35.14
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 2.3,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": 154.6,
-        "netMarginPct": 4.6,
-        "freeCashFlowMarginPct": 3.1,
-        "peRatio": 10.5,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.65
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "bad",
+          "status": "unavailable",
           "passed": false,
-          "detail": "Omzet j-o-j +2.3%; nettowinst j-o-j +154.6%."
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j +154.6%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "bad",
+          "status": "unavailable",
           "passed": false,
-          "detail": "Nettomarge over de laatste vier kwartalen: 4.6%."
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "bad",
+          "status": "unavailable",
           "passed": false,
-          "detail": "Vrije-kasstroommarge: 3.1%."
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 10.5; schuld/eigen vermogen 0.6."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -30.6%; RSI 46.7; volatiliteit 37.1%."
+          "detail": "Koers t.o.v. 200-daags -32.5%; RSI 45.7; volatiliteit 37.5%."
         }
       ],
-      "score": 1,
-      "complete": true,
+      "score": 0,
+      "complete": false,
       "signal": "REDUCE",
       "signalLabel": "Risicosignaal",
       "strategy": {
@@ -722,38 +722,38 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
       },
       "market": {
-        "price": 60.25,
-        "priceDate": "2026-12-04",
-        "sma50": 57.13,
-        "sma200": 61.21,
-        "rsi14": 59.3,
-        "atr14": 0.94,
-        "annualizedVolatilityPct": 17.9,
+        "price": 59.83,
+        "priceDate": "2026-12-07",
+        "sma50": 57.21,
+        "sma200": 61.18,
+        "rsi14": 58.2,
+        "atr14": 0.96,
+        "annualizedVolatilityPct": 18.0,
         "fiftyTwoWeekHigh": 67.94,
         "fiftyTwoWeekLow": 53.15
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 7.0,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": 27.9,
-        "netMarginPct": 22.3,
+        "netMarginPct": null,
         "freeCashFlowMarginPct": null,
-        "peRatio": 41.6,
+        "peRatio": null,
         "debtToEquity": 0.81
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "good",
-          "passed": true,
-          "detail": "Omzet j-o-j +7.0%; nettowinst j-o-j +27.9%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j +27.9%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 22.3%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
@@ -765,19 +765,19 @@
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "bad",
+          "status": "unavailable",
           "passed": false,
-          "detail": "K/W 41.6; schuld/eigen vermogen 0.8."
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.8."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -1.6%; RSI 59.3; volatiliteit 17.9%."
+          "detail": "Koers t.o.v. 200-daags -2.2%; RSI 58.2; volatiliteit 18.0%."
         }
       ],
-      "score": 2,
+      "score": 0,
       "complete": false,
       "signal": "AVOID",
       "signalLabel": "Geen koop",
@@ -812,76 +812,76 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
       },
       "market": {
-        "price": 109.46,
-        "priceDate": "2026-12-04",
-        "sma50": 104.71,
-        "sma200": 103.55,
-        "rsi14": 69.6,
-        "atr14": 3.99,
-        "annualizedVolatilityPct": 45.2,
+        "price": 110.64,
+        "priceDate": "2026-12-07",
+        "sma50": 104.79,
+        "sma200": 103.71,
+        "rsi14": 72.8,
+        "atr14": 4.21,
+        "annualizedVolatilityPct": 44.3,
         "fiftyTwoWeekHigh": 130.37,
         "fiftyTwoWeekLow": 72.8
       },
       "fundamentals": {
-        "revenueGrowthYoYPct": 24.4,
+        "revenueGrowthYoYPct": null,
         "netIncomeGrowthYoYPct": 59.2,
-        "netMarginPct": 22.3,
-        "freeCashFlowMarginPct": 20.5,
-        "peRatio": 29.1,
+        "netMarginPct": null,
+        "freeCashFlowMarginPct": null,
+        "peRatio": null,
         "debtToEquity": 0.58
       },
       "factors": [
         {
           "key": "growth",
           "label": "Groei",
-          "status": "good",
-          "passed": true,
-          "detail": "Omzet j-o-j +24.4%; nettowinst j-o-j +59.2%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Omzet j-o-j niet beschikbaar; nettowinst j-o-j +59.2%."
         },
         {
           "key": "profitability",
           "label": "Winstgevendheid",
-          "status": "good",
-          "passed": true,
-          "detail": "Nettomarge over de laatste vier kwartalen: 22.3%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Nettomarge over de laatste vier kwartalen: niet beschikbaar."
         },
         {
           "key": "cashflow",
           "label": "Kasstroom",
-          "status": "good",
-          "passed": true,
-          "detail": "Vrije-kasstroommarge: 20.5%."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "Vrije-kasstroommarge: niet beschikbaar."
         },
         {
           "key": "valuation",
           "label": "Waardering & balans",
-          "status": "good",
-          "passed": true,
-          "detail": "K/W 29.1; schuld/eigen vermogen 0.6."
+          "status": "unavailable",
+          "passed": false,
+          "detail": "K/W niet beschikbaar; schuld/eigen vermogen 0.6."
         },
         {
           "key": "trend",
           "label": "Trend & risico",
-          "status": "good",
-          "passed": true,
-          "detail": "Koers t.o.v. 200-daags +5.7%; RSI 69.6; volatiliteit 45.2%."
+          "status": "bad",
+          "passed": false,
+          "detail": "Koers t.o.v. 200-daags +6.7%; RSI 72.8; volatiliteit 44.3%."
         }
       ],
-      "score": 5,
-      "complete": true,
-      "signal": "BUY",
-      "signalLabel": "Koopkandidaat",
+      "score": 0,
+      "complete": false,
+      "signal": "EXIT",
+      "signalLabel": "5/5-bevestiging vervallen",
       "strategy": {
-        "active": true,
+        "active": false,
         "entryLow": 107.47,
         "entryHigh": 109.46,
         "stopLoss": 100.7,
         "takeProfit": 126.97,
         "rewardRiskRatio": 2,
         "startedAt": "2026-12-07T10:16:44Z",
-        "exitReason": null,
-        "exitAt": null,
-        "exitPrice": null,
+        "exitReason": "model",
+        "exitAt": "2026-12-07T23:57:06Z",
+        "exitPrice": 110.64,
         "rule": "Alleen actief bij recente aankoop en 5/5 geslaagde pijlers."
       },
       "marketSourceUrl": "https://finance.yahoo.com/quote/CSCO"
