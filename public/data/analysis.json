@@ -1,9 +1,9 @@
 {
   "mode": "educational-analysis",
   "metadata": {
-    "updatedAt": "2026-12-08T10:26:52Z",
+    "updatedAt": "2026-12-08T22:01:18Z",
     "modelVersion": "five-pillars-v2-notifications",
-    "liveUpdatedAt": "2026-12-07T23:57:06Z",
+    "liveUpdatedAt": "2026-12-08T22:01:17Z",
     "refreshIntervalHours": 4,
     "priceSource": "Yahoo Finance chart endpoint",
     "fundamentalsSource": "Yahoo Finance fundamentals time-series",
@@ -47,8 +47,8 @@
     },
     {
       "name": "Rohit Khanna",
-      "tradeCount": 625,
-      "stockTradeCount": 223,
+      "tradeCount": 621,
+      "stockTradeCount": 222,
       "latestDisclosureDate": "2026-11-05",
       "tickers": [
         "ZBH",
@@ -92,13 +92,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 205.39,
-        "priceDate": "2026-12-07",
+        "price": 209.07,
+        "priceDate": "2026-12-08",
         "sma50": 220.95,
-        "sma200": 192.43,
-        "rsi14": 27.9,
-        "atr14": 6.23,
-        "annualizedVolatilityPct": 30.8,
+        "sma200": 192.49,
+        "rsi14": 38.1,
+        "atr14": 5.65,
+        "annualizedVolatilityPct": 28.6,
         "fiftyTwoWeekHigh": 255.9,
         "fiftyTwoWeekLow": 144.97
       },
@@ -144,7 +144,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +6.7%; RSI 27.9; volatiliteit 30.8%."
+          "detail": "Koers t.o.v. 200-daags +8.6%; RSI 38.1; volatiliteit 28.6%."
         }
       ],
       "score": 0,
@@ -182,13 +182,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 273.77,
-        "priceDate": "2026-12-07",
-        "sma50": 310.95,
-        "sma200": 340.61,
-        "rsi14": 17.5,
-        "atr14": 15.39,
-        "annualizedVolatilityPct": 48.2,
+        "price": 283.0,
+        "priceDate": "2026-12-08",
+        "sma50": 311.22,
+        "sma200": 340.23,
+        "rsi14": 30.1,
+        "atr14": 14.59,
+        "annualizedVolatilityPct": 47.3,
         "fiftyTwoWeekHigh": 681.2,
         "fiftyTwoWeekLow": 252.84
       },
@@ -234,7 +234,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -19.6%; RSI 17.5; volatiliteit 48.2%."
+          "detail": "Koers t.o.v. 200-daags -16.8%; RSI 30.1; volatiliteit 47.3%."
         }
       ],
       "score": 0,
@@ -272,13 +272,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116378.pdf"
       },
       "market": {
-        "price": 247.95,
-        "priceDate": "2026-12-07",
-        "sma50": 232.43,
-        "sma200": 190.49,
-        "rsi14": 50.1,
-        "atr14": 11.43,
-        "annualizedVolatilityPct": 58.6,
+        "price": 251.95,
+        "priceDate": "2026-12-08",
+        "sma50": 233.98,
+        "sma200": 190.75,
+        "rsi14": 56.3,
+        "atr14": 11.4,
+        "annualizedVolatilityPct": 57.5,
         "fiftyTwoWeekHigh": 291.09,
         "fiftyTwoWeekLow": 118.15
       },
@@ -324,7 +324,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +30.2%; RSI 50.1; volatiliteit 58.6%."
+          "detail": "Koers t.o.v. 200-daags +32.1%; RSI 56.3; volatiliteit 57.5%."
         }
       ],
       "score": 0,
@@ -362,13 +362,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 109.16,
-        "priceDate": "2026-12-07",
-        "sma50": 99.27,
-        "sma200": 93.53,
-        "rsi14": 67.3,
-        "atr14": 3.1,
-        "annualizedVolatilityPct": 41.3,
+        "price": 107.32,
+        "priceDate": "2026-12-08",
+        "sma50": 99.58,
+        "sma200": 93.57,
+        "rsi14": 61.1,
+        "atr14": 3.03,
+        "annualizedVolatilityPct": 41.0,
         "fiftyTwoWeekHigh": 112.55,
         "fiftyTwoWeekLow": 79.12
       },
@@ -414,7 +414,7 @@
           "label": "Trend & risico",
           "status": "good",
           "passed": true,
-          "detail": "Koers t.o.v. 200-daags +16.7%; RSI 67.3; volatiliteit 41.3%."
+          "detail": "Koers t.o.v. 200-daags +14.7%; RSI 61.1; volatiliteit 41.0%."
         }
       ],
       "score": 1,
@@ -452,13 +452,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 458.57,
-        "priceDate": "2026-12-07",
-        "sma50": 515.59,
-        "sma200": 447.43,
-        "rsi14": 23.4,
-        "atr14": 16.29,
-        "annualizedVolatilityPct": 29.6,
+        "price": 476.88,
+        "priceDate": "2026-12-08",
+        "sma50": 514.94,
+        "sma200": 447.89,
+        "rsi14": 37.6,
+        "atr14": 16.13,
+        "annualizedVolatilityPct": 30.5,
         "fiftyTwoWeekHigh": 559.15,
         "fiftyTwoWeekLow": 349.2
       },
@@ -504,7 +504,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +2.5%; RSI 23.4; volatiliteit 29.6%."
+          "detail": "Koers t.o.v. 200-daags +6.5%; RSI 37.6; volatiliteit 30.5%."
         }
       ],
       "score": 0,
@@ -542,13 +542,13 @@
         "sourceUrl": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116399.pdf"
       },
       "market": {
-        "price": 287.75,
-        "priceDate": "2026-12-07",
-        "sma50": 310.23,
-        "sma200": 335.7,
-        "rsi14": 52.2,
-        "atr14": 11.63,
-        "annualizedVolatilityPct": 42.0,
+        "price": 284.55,
+        "priceDate": "2026-12-08",
+        "sma50": 309.07,
+        "sma200": 335.57,
+        "rsi14": 52.4,
+        "atr14": 11.7,
+        "annualizedVolatilityPct": 41.4,
         "fiftyTwoWeekHigh": 408.61,
         "fiftyTwoWeekLow": 262.73
       },
@@ -594,7 +594,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -14.3%; RSI 52.2; volatiliteit 42.0%."
+          "detail": "Koers t.o.v. 200-daags -15.2%; RSI 52.4; volatiliteit 41.4%."
         }
       ],
       "score": 0,
@@ -632,12 +632,12 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/7dfdae57-9401-4bf1-9059-85d1e5ee4a84/"
       },
       "market": {
-        "price": 36.78,
-        "priceDate": "2026-12-07",
-        "sma50": 41.39,
-        "sma200": 54.53,
-        "rsi14": 45.7,
-        "atr14": 1.53,
+        "price": 36.36,
+        "priceDate": "2026-12-08",
+        "sma50": 41.25,
+        "sma200": 54.32,
+        "rsi14": 43.8,
+        "atr14": 1.51,
         "annualizedVolatilityPct": 37.5,
         "fiftyTwoWeekHigh": 88.93,
         "fiftyTwoWeekLow": 35.14
@@ -684,7 +684,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -32.5%; RSI 45.7; volatiliteit 37.5%."
+          "detail": "Koers t.o.v. 200-daags -33.1%; RSI 43.8; volatiliteit 37.5%."
         }
       ],
       "score": 0,
@@ -722,12 +722,12 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
       },
       "market": {
-        "price": 59.83,
-        "priceDate": "2026-12-07",
-        "sma50": 57.21,
-        "sma200": 61.18,
-        "rsi14": 58.2,
-        "atr14": 0.96,
+        "price": 59.26,
+        "priceDate": "2026-12-08",
+        "sma50": 57.29,
+        "sma200": 61.14,
+        "rsi14": 57.7,
+        "atr14": 0.95,
         "annualizedVolatilityPct": 18.0,
         "fiftyTwoWeekHigh": 67.94,
         "fiftyTwoWeekLow": 53.15
@@ -774,7 +774,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags -2.2%; RSI 58.2; volatiliteit 18.0%."
+          "detail": "Koers t.o.v. 200-daags -3.1%; RSI 57.7; volatiliteit 18.0%."
         }
       ],
       "score": 0,
@@ -812,13 +812,13 @@
         "sourceUrl": "https://efdsearch.senate.gov/search/view/ptr/94c5f7b9-cdbc-40b4-aeba-de920da58588/"
       },
       "market": {
-        "price": 110.64,
-        "priceDate": "2026-12-07",
-        "sma50": 104.79,
-        "sma200": 103.71,
-        "rsi14": 72.8,
-        "atr14": 4.21,
-        "annualizedVolatilityPct": 44.3,
+        "price": 117.01,
+        "priceDate": "2026-12-08",
+        "sma50": 104.99,
+        "sma200": 103.9,
+        "rsi14": 76.7,
+        "atr14": 4.62,
+        "annualizedVolatilityPct": 45.7,
         "fiftyTwoWeekHigh": 130.37,
         "fiftyTwoWeekLow": 72.8
       },
@@ -864,7 +864,7 @@
           "label": "Trend & risico",
           "status": "bad",
           "passed": false,
-          "detail": "Koers t.o.v. 200-daags +6.7%; RSI 72.8; volatiliteit 44.3%."
+          "detail": "Koers t.o.v. 200-daags +12.6%; RSI 76.7; volatiliteit 45.7%."
         }
       ],
       "score": 0,
