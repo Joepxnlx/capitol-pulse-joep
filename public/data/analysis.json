@@ -1,7 +1,7 @@
 {
   "mode": "educational-analysis",
   "metadata": {
-    "updatedAt": "2026-12-12T11:20:04Z",
+    "updatedAt": "2026-12-13T03:07:56Z",
     "modelVersion": "five-pillars-v2-notifications",
     "liveUpdatedAt": "2026-12-12T11:20:03Z",
     "refreshIntervalHours": 4,
@@ -193,7 +193,7 @@
         "rsi14": 56.7,
         "atr14": 11.8,
         "annualizedVolatilityPct": 46.6,
-        "fiftyTwoWeekHigh": 681.2,
+        "fiftyTwoWeekHigh": 679.26,
         "fiftyTwoWeekLow": 252.84
       },
       "fundamentals": {
