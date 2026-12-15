@@ -1,11 +1,11 @@
 {
   "mode": "live",
   "metadata": {
-    "updatedAt": "2026-12-13T18:13:06Z",
+    "updatedAt": "2026-12-15T05:29:14Z",
     "sourceId": "kadoa-congress-trading-monitor",
     "source": "Kadoa Congress Trading Monitor, uit officiële House Clerk- en Senate eFD-filings",
     "sourceUrl": "https://github.com/kadoa-org/congress-trading-monitor",
-    "sourceEtag": "W/\"25269d91802a0932b8765256d3df502d521209550d6bd4e0f428f5e26b34490e\"",
+    "sourceEtag": "W/\"ffdff00a1cf12f391a410b3c1ea584633737e8388a70bbd0b2d81093d2d00bee\"",
     "recordCount": 1500,
     "rejectedRecords": 0,
     "notice": "Transacties verschijnen pas nadat ze openbaar zijn gemaakt."
