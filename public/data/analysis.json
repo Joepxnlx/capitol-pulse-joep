@@ -1,9 +1,9 @@
 {
   "mode": "educational-analysis",
   "metadata": {
-    "updatedAt": "2026-12-16T01:28:50Z",
+    "updatedAt": "2026-12-16T12:50:20Z",
     "modelVersion": "five-pillars-v2-notifications",
-    "liveUpdatedAt": "2026-12-16T01:28:50Z",
+    "liveUpdatedAt": "2026-12-16T12:50:20Z",
     "refreshIntervalHours": 4,
     "priceSource": "Yahoo Finance chart endpoint",
     "fundamentalsSource": "Yahoo Finance fundamentals time-series",
@@ -36,7 +36,7 @@
     },
     {
       "name": "Michael T. McCaul",
-      "tradeCount": 91,
+      "tradeCount": 90,
       "stockTradeCount": 62,
       "latestDisclosureDate": "2026-10-14",
       "tickers": [
